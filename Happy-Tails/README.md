@@ -74,4 +74,4 @@ The project has not been independently compiled or executed here. Because this i
 
 ---
 
-[**Back to the full Data Science portfolio**](../)
+<p align="center"><strong><a href="../">Back to the full Data Science portfolio</a></strong></p>
