@@ -84,4 +84,4 @@ The queries were recovered from saved definitions in the original `Homework 10-1
 
 ---
 
-[Back to Data Science portfolio](../)
+[**Back to the full Data Science portfolio**](../)
