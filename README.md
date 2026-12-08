@@ -21,7 +21,7 @@ This repository showcases selected academic projects and technical work.
 | **Programming** | Python, R, SQL, C# |
 | **Data Analysis** | pandas, NumPy, exploratory data analysis, data cleaning, statistical testing |
 | **Machine Learning** | scikit-learn, classification, regression, clustering, model evaluation, hyperparameter tuning |
-| **Visualization & Reporting** | matplotlib, ggplot2, Tableau, Excel |
+| **Visualization & Reporting** | matplotlib, ggplot2, Tableau, Power BI, Excel |
 | **Development Environments** | Jupyter Notebook, RStudio, VS Code, GitHub |
 
 ---
@@ -32,7 +32,7 @@ This repository showcases selected academic projects and technical work.
 
 Python · Supervised Machine Learning · Classification · Group Project
 
-For this group project, I completed much of the Python programming, exploratory data analysis, and visualizations for a dataset of approximately 8,000 observations examining social media habits, sleep, and mental health. I used pandas and scikit-learn to analyze the data, build and tune a Random Forest classifier with GridSearchCV, and evaluate its predictive performance and feature importance. Our team compared Random Forest with k-nearest neighbors, logistic regression, and gradient boosting, ultimately recommending Random Forest based on the model evaluation.
+For this group project, I completed much of the Python programming, exploratory data analysis, and visualizations for a dataset of approximately 8,000 observations examining social media habits, sleep, and mental health. I used pandas and scikit-learn to analyze the data, tune a Random Forest classifier with GridSearchCV, achieve approximately 86% test accuracy, and evaluate feature importance. Our team compared Random Forest with k-nearest neighbors, logistic regression, and gradient boosting, ultimately recommending Random Forest based on the model evaluation.
 
 [View Python Notebook](CIS_315_Final_Project.ipynb)
 
